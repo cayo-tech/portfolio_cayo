@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cayo Vinicius – Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <span class="logo">Cayo Vinicius</span>
+    <a href="#inicio">Apresentação</a>
+    <a href="#sesi">Conteúdo Sesi</a>
+    <a href="#senai">Conteúdo Senai</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ========== APRESENTAÇÃO ========== -->
+  <section id="inicio" class="hero">
+    <div class="hero-texto">
+      <h1>Cayo Vinicius</h1>
+      <p>Meu nome é <strong>Cayo Vinicius da Silva</strong>, tenho 18 anos e sou da turma do <strong>3ºD de informática</strong>. Gosto de jogar futebol e jogos online.</p>
+    </div>
+    <figure class="hero-foto">
+      <img src="img/foto.jpg" alt="Foto de Cayo Vinicius">
+    </figure>
+  </section>
+
+  <!-- ========== CONTEÚDO SESI ==========
+       Para editar: copie um bloco <article class="card"> e troque o título e o texto. -->
+  <section id="sesi">
+    <h2>Conteúdo Sesi</h2>
+    <p class="sub">Trabalhos e atividades feitos no Sesi.</p>
+
+    <!-- TÓPICO: copie do "h3" até o fim da "div class=galeria" para criar outro tópico -->
+    <h3 class="topico">Atividades de matemática</h3>
+    <div class="galeria">
+      <button type="button" aria-label="Ampliar foto 1 das atividades de matemática">
+        <img src="img/atividade-1.jpg" alt="Caderno com atividade de matemática, foto 1">
+      </button>
+      <button type="button" aria-label="Ampliar foto 2 das atividades de matemática">
+        <img src="img/atividade-2.jpg" alt="Caderno com atividade de matemática, foto 2">
+      </button>
+      <button type="button" aria-label="Ampliar foto 3 das atividades de matemática">
+        <img src="img/atividade-3.jpg" alt="Caderno com atividade de matemática, foto 3">
+      </button>
+      <button type="button" aria-label="Ampliar foto 4 das atividades de matemática">
+        <img src="img/atividade-4.jpg" alt="Caderno com atividade de matemática, foto 4">
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== CONTEÚDO SENAI ==========
+       Para editar: copie um bloco <article class="card"> e troque o título e o texto. -->
+  <section id="senai">
+    <h2>Conteúdo Senai</h2>
+    <p class="sub">Projetos e aprendizados do Senai.</p>
+
+    <!-- Para adicionar outro trabalho: copie um bloco "article class=projeto" inteiro,
+         troque o título, o nome da imagem (pasta img) e o texto alt. -->
+    <div class="projetos">
+      <article class="projeto">
+        <h3 class="topico">Projeto JES2026</h3>
+        <button type="button" aria-label="Ampliar imagem: Projeto JES2026">
+          <img src="img/senai-jes2026.jpg" alt="Tela inicial do aplicativo Jogos Estudantis JES 2026, com jogos do dia e placar">
+        </button>
+      </article>
+      <article class="projeto">
+        <h3 class="topico">Atividade de banco de dados</h3>
+        <button type="button" aria-label="Ampliar imagem: Atividade de banco de dados">
+          <img src="img/senai-banco-de-dados.jpg" alt="Código SQL que cria a tabela funcionários e insere vários registros">
+        </button>
+      </article>
+      <article class="projeto">
+        <h3 class="topico">Atividade de BackEnd</h3>
+        <button type="button" aria-label="Ampliar imagem: Atividade de BackEnd">
+          <img src="img/senai-backend.jpg" alt="Editor de código com os arquivos index.html e script.js do programa de números primos">
+        </button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>© Cayo Vinicius da Silva</footer>
+
+<dialog id="visualizador">
+  <img src="" alt="">
+  <p>Clique para fechar</p>
+</dialog>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

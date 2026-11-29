@@ -1,0 +1,65 @@
+:root{
+  --navy:#0a1a3a; --navy-2:#102552; --line:#23407f;
+  --ice:#e8efff; --muted:#a9b8da; --accent:#5cc8ff; --gold:#ffc857;
+  color-scheme:dark; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--navy);color:var(--ice);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Menu */
+header{position:sticky;top:0;z-index:5;background:rgba(10,26,58,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{max-width:960px;margin:0 auto;padding:14px 24px;display:flex;gap:28px;align-items:center}
+nav .logo{font-weight:800;margin-right:auto;letter-spacing:.02em}
+nav a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover{color:var(--ice);border-color:var(--gold)}
+
+section{max-width:960px;margin:0 auto;padding:88px 24px}
+
+/* Apresentação */
+.hero{min-height:78vh;display:flex;align-items:center;gap:56px}
+.hero-texto{flex:1;min-width:0}
+.hero-foto{flex:0 0 300px;margin:0}
+.hero-foto img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:2px solid var(--line);box-shadow:14px 14px 0 var(--navy-2),14px 14px 0 2px var(--gold)}
+@media (max-width:760px){.hero{flex-direction:column-reverse;align-items:flex-start;gap:36px;min-height:auto}.hero-foto{flex-basis:auto;width:min(260px,100%)}}
+.hero h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.95;font-weight:800;margin:0 0 28px;letter-spacing:-.03em}
+.hero h1::after{content:"";display:block;width:96px;height:6px;background:var(--gold);margin-top:24px}
+.hero p{max-width:60ch;font-size:1.2rem;color:var(--muted);margin:0}
+.hero p strong{color:var(--ice);font-weight:600}
+
+/* Seções de conteúdo */
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 8px;font-weight:800;padding-left:16px;border-left:6px solid var(--accent)}
+.sub{color:var(--muted);margin:0 0 36px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.card{background:var(--navy-2);border:1px solid var(--line);border-radius:10px;padding:24px;min-height:150px}
+.card h3{margin:0 0 8px;font-size:1.15rem}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.card.vazio{border-style:dashed;background:transparent;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center}
+#senai h2{border-left-color:var(--gold)}
+
+
+/* Galeria de fotos (Conteúdo Sesi) */
+.topico{font-size:1.4rem;margin:0 0 20px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.galeria button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--navy-2);cursor:pointer}
+.galeria img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .2s}
+.galeria button:hover img{transform:scale(1.03)}
+dialog{background:var(--navy);color:var(--ice);border:1px solid var(--line);border-radius:12px;padding:12px;max-width:min(94vw,1100px);max-height:92vh}
+dialog img{display:block;max-width:100%;max-height:80vh;margin:0 auto}
+dialog p{margin:8px 0 0;text-align:center;color:var(--muted);font-size:.9rem}
+dialog::backdrop{background:rgba(5,12,30,.85)}
+
+/* Trabalhos lado a lado (Conteúdo Senai) */
+.projetos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;align-items:start}
+.projeto .topico{font-size:1.15rem;margin:0 0 14px;padding-bottom:8px}
+.projeto button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--navy-2);cursor:pointer}
+.projeto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top left;transition:transform .2s}
+.projeto button:hover img{transform:scale(1.03)}
+
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);padding:28px 24px;font-size:.9rem}
+
+@media (max-width:520px){nav{gap:16px;padding:12px 16px}section{padding:64px 16px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
